@@ -409,6 +409,12 @@ a:hover {
   transition: transform 0.4s ease;
 }
 
+/* Photos that should never be cropped: keep their own proportions */
+.card-photo.whole {
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 /* Product shots on a white background: show the whole thing */
 .card-photo.contain {
   object-fit: contain;
